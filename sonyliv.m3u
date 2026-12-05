@@ -1,4 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg" group-title="sonyliv-Golf", Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796504579~acl=/*~id=91822758076709724244352497578384~hmac=3eb241f4a055f55f1faa34b12a6df464b4f517e125dc7f6368806ab210710419
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="sonyliv-Fight Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [ENG] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
+https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a
+
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="sonyliv-Fight Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [HIN] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a
+
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="sonyliv-Fight Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TAM] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a
+
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="sonyliv-Fight Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TEL] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a
+
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="sonyliv-Fight Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [KAN] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a
 
