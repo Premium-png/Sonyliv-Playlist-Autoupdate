@@ -1,38 +1,25 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "21:07:03 08-12-2026",
+    "last update time": "06:43:13 09-12-2026",
     "matches": [
         {
             "event_category": "Football",
-            "isLive": true,
-            "contentId": "1090558051_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg",
+            "isLive": false,
+            "contentId": 1090558161,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030795/1796737693855170_ISL26_Mohun-Bagan_vs_Benguluru_promo_Tonight_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "UEFA Youth League 2026-27",
-            "match_name": "Bayern Munich vs SK Slavia Praha - 8 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796787423~acl=/*~id=50587472058708138105151420822951~hmac=e0729c05fb87e75472e014f9146311777160eccfd5cf45393fb3e090e2bbca42",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796787423~acl=/*~id=50587472058708138105151420822951~hmac=e0729c05fb87e75472e014f9146311777160eccfd5cf45393fb3e090e2bbca42",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796787423~acl=/*~id=50587472058708138105151420822951~hmac=e0729c05fb87e75472e014f9146311777160eccfd5cf45393fb3e090e2bbca42"
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - MG Indian Super League 2026-27"
         },
         {
             "event_category": "Football",
             "isLive": false,
-            "contentId": 1090558294,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030655/1796453812952393_champions_leagues_9th_Dec__landscape_thumbnail.jpg",
+            "contentId": 1090558501,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030748/1796651470537502_champions_league_10dec_landscape_thumbnail.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - UEFA Champions League 2026-27"
-        },
-        {
-            "event_category": "Fight Sports",
-            "isLive": false,
-            "contentId": 1090557648,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030774/179671588034075_UFC_335_Oliveira_vs_Lopes_promo_DDT_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes"
         },
         {
             "event_category": "Cricket",
@@ -42,24 +29,6 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "HIN",
             "event_name": "Upcoming - DP World Women's U19 Asia Cup 2026"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090557866,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030722/1796631860868765_UCL_26_Barcelona_vs_Man-City_Tonight_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - FC Barcelona vs Manchester City - UEFA Champions League 2026-27"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090557869,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132218065608_UCL26_MD6_Aston-Villa_vs_PSG_promo_Tonight_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - Aston Villa vs PSG - UEFA Champions League 2026-27"
         },
         {
             "event_category": "Football",
@@ -80,6 +49,15 @@
             "event_name": "Upcoming - Liverpool vs FC Porto - UEFA Champions League 2026-27"
         },
         {
+            "event_category": "Fight Sports",
+            "isLive": false,
+            "contentId": 1090557648,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030774/179671588034075_UFC_335_Oliveira_vs_Lopes_promo_DDT_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
+            "audioLanguageName": "ENG",
+            "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes"
+        },
+        {
             "event_category": "Cricket",
             "isLive": false,
             "contentId": 1090557668,
@@ -87,15 +65,6 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "HIN",
             "event_name": "Upcoming - Asia Cup 2027"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090558501,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030748/1796651470537502_champions_league_10dec_landscape_thumbnail.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - UEFA Champions League 2026-27"
         },
         {
             "event_category": "Football",
@@ -114,15 +83,6 @@
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - Matchday 6 - UEFA Champions League 2026-27"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090558161,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - MG Indian Super League 2026-27"
         },
         {
             "event_category": "Cricket",
