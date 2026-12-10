@@ -1,47 +1,29 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "09:49:58 10-12-2026",
+    "last update time": "01:30:28 11-12-2026",
     "matches": [
         {
-            "event_category": "Cricket",
+            "event_category": "Football",
             "isLive": true,
-            "contentId": "1090558728_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796796222472479_NZ-W_vs_BAN-W_1st-T20I_live_landscape_thumb.jpg",
+            "contentId": "1090558787_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796215031932822_UEL_MD6_AC-Milan-vs-Sunderland_live_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
-            "event_name": "Bangladesh Women's Tour of New Zealand 2026",
-            "match_name": "1st T20I - 10 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796919598~acl=/*~id=21010368507324694636627264663596~hmac=ea00e0665c7222bf5f2f4bf3868f113f14164dab3afc811e778b22bce1df0e75",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796919598~acl=/*~id=21010368507324694636627264663596~hmac=ea00e0665c7222bf5f2f4bf3868f113f14164dab3afc811e778b22bce1df0e75",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796919598~acl=/*~id=21010368507324694636627264663596~hmac=ea00e0665c7222bf5f2f4bf3868f113f14164dab3afc811e778b22bce1df0e75"
+            "event_name": "UEFA Europa League 2026-27",
+            "match_name": "AC Milan vs Sunderland AFC - 11 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796976028~acl=/*~id=29994819537720403305739489967716~hmac=2bc4eac773f6bfbfd0fd7e33108308fcf166a86be9281afb706b229fb6b6106e",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796976028~acl=/*~id=29994819537720403305739489967716~hmac=2bc4eac773f6bfbfd0fd7e33108308fcf166a86be9281afb706b229fb6b6106e",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796976028~acl=/*~id=29994819537720403305739489967716~hmac=2bc4eac773f6bfbfd0fd7e33108308fcf166a86be9281afb706b229fb6b6106e"
         },
         {
             "event_category": "Cricket",
             "isLive": false,
             "contentId": 1090558678,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030753/1796653348551650_AC26_womens_U19_india_vs_indonesia_dated_landscape_thumb.jpg",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030753/1796653339415650_AC26_womens_U19_india_vs_indonesia_today_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "HIN",
             "event_name": "Upcoming - India vs Indonesia - DP World Women's U19 Asia Cup 2026"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090558161,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030886/1796868617630890_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_tonight_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - MG Indian Super League 2026-27"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090558502,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030819/1796778648145133_UEL26_Milan_vs_Sunderland_tonight_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - Matchday 6 - UEFA Europa League 2026-27"
         },
         {
             "event_category": "Fight Sports",
@@ -51,6 +33,24 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090558161,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030863/1796815609478766_ISL_26_Inter-Kashi-vs-NorthEast-United-FC_promo_DDT_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - MG Indian Super League 2026-27"
+        },
+        {
+            "event_category": "Cricket",
+            "isLive": false,
+            "contentId": 1090558968,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030901/1796904639040414_AWCU19_India_vs_Pakistan_promo_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - India vs Pakistan - DP World Women's U19 Asia Cup 2026"
         },
         {
             "event_category": "Cricket",
