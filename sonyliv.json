@@ -1,35 +1,26 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "16:21:53 14-12-2026",
+    "last update time": "13:44:40 15-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
             "isLive": true,
-            "contentId": "1090559299_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030990/1796992736941902_AWCU19_14Dec_Bangladesh_vs_Nepal_live_landscape_thumb.jpg",
+            "contentId": "1090559343_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030995/1796994575913298_AWCU19_15Dec_India_vs_Thailand_live_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "DP World Women's U19 Asia Cup 2026",
-            "match_name": "Bangladesh vs Nepal - 14 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797288713~acl=/*~id=81652199245311555126426692651204~hmac=67d95dc34d84c6f056d5ccf676522038c7ee6291c3a6d950b9029fd17e52999e",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797288713~acl=/*~id=81652199245311555126426692651204~hmac=67d95dc34d84c6f056d5ccf676522038c7ee6291c3a6d950b9029fd17e52999e",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797288713~acl=/*~id=81652199245311555126426692651204~hmac=67d95dc34d84c6f056d5ccf676522038c7ee6291c3a6d950b9029fd17e52999e"
-        },
-        {
-            "event_category": "Cricket",
-            "isLive": false,
-            "contentId": 1090559407,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031061/1797223564431166_AWCU19_India_vs_Thailand_Promo_landscape_thumb_dated.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - India vs Thailand - DP World Women's U19 Asia Cup 2026"
+            "match_name": "India vs Thailand - 15 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797365680~acl=/*~id=64717711733870163632809124017470~hmac=1fc30f24b6454bc41a6a8aa55b7ddc14870a16a78883668d4acf30b20b5a7370",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797365680~acl=/*~id=64717711733870163632809124017470~hmac=1fc30f24b6454bc41a6a8aa55b7ddc14870a16a78883668d4acf30b20b5a7370",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797365680~acl=/*~id=64717711733870163632809124017470~hmac=1fc30f24b6454bc41a6a8aa55b7ddc14870a16a78883668d4acf30b20b5a7370"
         },
         {
             "event_category": "Football",
             "isLive": false,
             "contentId": 1090558161,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031087/179724316462758_ISL26_Chennaiyin-FC-vs-Inter-Kashi_promo_DDT_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - MG Indian Super League 2026-27"
