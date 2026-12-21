@@ -1,26 +1,13 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "07:54:22 21-12-2026",
+    "last update time": "15:08:17 21-12-2026",
     "matches": [
-        {
-            "event_category": "Cricket",
-            "isLive": true,
-            "contentId": "1090560170_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "ENG",
-            "event_name": "Bangladesh Women's Tour of New Zealand 2026",
-            "match_name": "2nd ODI - 21 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797863062~acl=/*~id=15535203806687820619014946245569~hmac=968a27a8ade7368e17204e9c3a04b479f04eacd940aa14579905ee04d1fb3dd9",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797863062~acl=/*~id=15535203806687820619014946245569~hmac=968a27a8ade7368e17204e9c3a04b479f04eacd940aa14579905ee04d1fb3dd9",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797863062~acl=/*~id=15535203806687820619014946245569~hmac=968a27a8ade7368e17204e9c3a04b479f04eacd940aa14579905ee04d1fb3dd9"
-        },
         {
             "event_category": "Football",
             "isLive": false,
             "contentId": 1090558161,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031329/1797836245598320_ISL26_Mumbai-City-FC-vs-Inter-Kashi_promo_Tonight_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - MG Indian Super League 2026-27"
