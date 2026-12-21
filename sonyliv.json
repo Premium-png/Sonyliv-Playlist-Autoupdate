@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "04:52:45 21-12-2026",
+    "last update time": "07:54:22 21-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
@@ -12,9 +12,9 @@
             "audioLanguageName": "ENG",
             "event_name": "Bangladesh Women's Tour of New Zealand 2026",
             "match_name": "2nd ODI - 21 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797852165~acl=/*~id=84479560927027576054648475233211~hmac=c297d79bb64459822d9c4b7e795b6dc1acab0561b6f200152d1bbb503a7f759c",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797852165~acl=/*~id=84479560927027576054648475233211~hmac=c297d79bb64459822d9c4b7e795b6dc1acab0561b6f200152d1bbb503a7f759c",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797852165~acl=/*~id=84479560927027576054648475233211~hmac=c297d79bb64459822d9c4b7e795b6dc1acab0561b6f200152d1bbb503a7f759c"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797863062~acl=/*~id=15535203806687820619014946245569~hmac=968a27a8ade7368e17204e9c3a04b479f04eacd940aa14579905ee04d1fb3dd9",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797863062~acl=/*~id=15535203806687820619014946245569~hmac=968a27a8ade7368e17204e9c3a04b479f04eacd940aa14579905ee04d1fb3dd9",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797863062~acl=/*~id=15535203806687820619014946245569~hmac=968a27a8ade7368e17204e9c3a04b479f04eacd940aa14579905ee04d1fb3dd9"
         },
         {
             "event_category": "Football",
